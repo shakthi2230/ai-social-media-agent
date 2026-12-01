@@ -1,0 +1,24 @@
+[2026-11-25 11:34:44.549] [INIT].... → Crawl4AI 0.9.6 
+[2026-11-25 11:34:46.082] [FETCH]... ↓ https://example.com                                                                                  | ✓ | ⏱: 1.45s 
+[2026-11-25 11:34:46.123] [SCRAPE].. ◆ https://example.com                                                                                  | ✓ | ⏱: 0.04s 
+[2026-11-25 11:34:46.146] [COMPLETE] ● https://example.com                                                                                  | ✓ | ⏱: 1.53s 
+[2026-11-25 11:34:48.140] [INIT].... → Crawl4AI 0.9.6 
+[2026-11-25 11:34:50.113] [FETCH]... ↓ https://www.vpearlsolutions.com/                                                                     | ✓ | ⏱: 1.92s 
+[2026-11-25 11:34:50.270] [SCRAPE].. ◆ https://www.vpearlsolutions.com/                                                                     | ✓ | ⏱: 0.15s 
+[2026-11-25 11:34:50.334] [COMPLETE] ● https://www.vpearlsolutions.com/                                                                     | ✓ | ⏱: 2.14s 
+[2026-11-25 11:36:29.258] [INIT].... → Crawl4AI 0.9.6 
+[2026-11-25 11:36:30.246] [FETCH]... ↓ https://example.com                                                                                  | ✓ | ⏱: 0.94s 
+[2026-11-25 11:36:30.255] [SCRAPE].. ◆ https://example.com                                                                                  | ✓ | ⏱: 0.01s 
+[2026-11-25 11:36:30.267] [COMPLETE] ● https://example.com                                                                                  | ✓ | ⏱: 0.97s 
+[2026-11-25 11:36:32.008] [INIT].... → Crawl4AI 0.9.6 
+[2026-11-25 11:36:33.742] [FETCH]... ↓ https://www.vpearlsolutions.com/                                                                     | ✓ | ⏱: 1.69s 
+[2026-11-25 11:36:33.837] [SCRAPE].. ◆ https://www.vpearlsolutions.com/                                                                     | ✓ | ⏱: 0.09s 
+[2026-11-25 11:36:33.875] [COMPLETE] ● https://www.vpearlsolutions.com/                                                                     | ✓ | ⏱: 1.82s 
+[2026-11-25 11:39:24.726] [INIT].... → Crawl4AI 0.9.6 
+[2026-11-25 11:39:26.045] [FETCH]... ↓ https://example.com                                                                                  | ✓ | ⏱: 1.19s 
+[2026-11-25 11:39:26.077] [SCRAPE].. ◆ https://example.com                                                                                  | ✓ | ⏱: 0.03s 
+[2026-11-25 11:39:26.095] [COMPLETE] ● https://example.com                                                                                  | ✓ | ⏱: 1.26s 
+[2026-11-25 11:39:28.198] [INIT].... → Crawl4AI 0.9.6 
+[2026-11-25 11:39:29.952] [FETCH]... ↓ https://www.vpearlsolutions.com/                                                                     | ✓ | ⏱: 1.73s 
+[2026-11-25 11:39:30.056] [SCRAPE].. ◆ https://www.vpearlsolutions.com/                                                                     | ✓ | ⏱: 0.10s 
+[2026-11-25 11:39:30.106] [COMPLETE] ● https://www.vpearlsolutions.com/                                                                     | ✓ | ⏱: 1.89s 

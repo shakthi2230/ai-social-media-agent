@@ -1,0 +1,251 @@
+{
+ "2026-12-01": {
+  "1": {
+   "candidates": [
+    {
+     "kind": "world_day",
+     "name": "World AIDS Day",
+     "role": "",
+     "description": "Global observance dedicated to raising awareness about the AIDS pandemic and showing support for people living with HIV.",
+     "importance": 9,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    },
+    {
+     "kind": "festival",
+     "name": "Kalabhairav Jayanti",
+     "role": "",
+     "description": "Hindu festival dedicated to Lord Kalabhairav, observed with traditional prayers and rituals for protection and removing negative energies.",
+     "importance": 8,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    },
+    {
+     "kind": "festival",
+     "name": "Hornbill Festival",
+     "role": "",
+     "description": "Celebration showcasing the vibrant cultural heritage and traditions of Nagaland, beginning on December 1.",
+     "importance": 7,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    },
+    {
+     "kind": "national_day",
+     "name": "Statehood Day of Nagaland",
+     "role": "",
+     "description": "Commemorating the establishment of Nagaland as the 16th state of India on December 1, 1963.",
+     "importance": 7,
+     "confident": true,
+     "source_url": "https://observervoice.com/1-december-in-indian-and-world-history-4633"
+    }
+   ],
+   "used": [
+    "World AIDS Day"
+   ]
+  },
+  "2": {
+   "candidates": [
+    {
+     "kind": "world_day",
+     "name": "World AIDS Day",
+     "role": "",
+     "description": "Global observance dedicated to raising awareness about the HIV/AIDS epidemic and showing support worldwide.",
+     "importance": 9,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    },
+    {
+     "kind": "festival",
+     "name": "Kalabhairav Jayanti",
+     "role": "",
+     "description": "Traditional Hindu festival dedicated to honoring Lord Kalabhairav with special prayers and rituals.",
+     "importance": 7,
+     "confident": true,
+     "source_url": "https://english.dainikjagranmpcg.com/religion/december-2026-religious-calendar-check-hindu-festivals-hanukkah-bodhi-day/article-45720"
+    },
+    {
+     "kind": "festival",
+     "name": "Hornbill Festival",
+     "role": "",
+     "description": "Vibrant cultural festival showcasing the rich heritage and traditions of Nagaland, beginning today.",
+     "importance": 6,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    }
+   ],
+   "used": [
+    "World AIDS Day"
+   ]
+  },
+  "3": {
+   "candidates": [
+    {
+     "kind": "world_day",
+     "name": "World AIDS Day",
+     "role": "",
+     "description": "Global observance dedicated to raising awareness about the HIV/AIDS epidemic and supporting worldwide prevention efforts.",
+     "importance": 9,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    },
+    {
+     "kind": "festival",
+     "name": "Kalabhairav Jayanti",
+     "role": "",
+     "description": "Traditional Hindu festival commemorating the manifestation of Lord Kalabhairav, observed with special prayers and rituals.",
+     "importance": 8,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    },
+    {
+     "kind": "birthday",
+     "name": "Tipu Sultan",
+     "role": "Indian ruler of Mysore and pioneer of military rocket artillery.",
+     "description": "Remembering the Tiger of Mysore on his birth anniversary for his pioneering indigenous rocket technology innovations.",
+     "importance": 7,
+     "confident": true,
+     "source_url": "https://www.onthisday.com/birthdays/december/1"
+    },
+    {
+     "kind": "milestone",
+     "name": "Formation of Border Security Force (BSF)",
+     "role": "",
+     "description": "Commemorating the establishment day of India's primary border guarding organization, ensuring national security.",
+     "importance": 7,
+     "confident": true,
+     "source_url": "https://observervoice.com/1-december-in-indian-and-world-history-4633"
+    },
+    {
+     "kind": "milestone",
+     "name": "Statehood Day of Nagaland",
+     "role": "",
+     "description": "Celebrating the day Nagaland officially became the 16th state of the Indian Union in 1963.",
+     "importance": 6,
+     "confident": true,
+     "source_url": "https://observervoice.com/1-december-in-indian-and-world-history-4633"
+    }
+   ],
+   "used": [
+    "World AIDS Day"
+   ]
+  },
+  "4": {
+   "candidates": [
+    {
+     "kind": "world_day",
+     "name": "World AIDS Day",
+     "role": "",
+     "description": "Global observance dedicated to raising awareness about the HIV/AIDS epidemic and supporting worldwide prevention efforts.",
+     "importance": 9,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    },
+    {
+     "kind": "festival",
+     "name": "Kalabhairav Jayanti",
+     "role": "",
+     "description": "Traditional Hindu festival commemorating the manifestation of Lord Kalabhairav, observed with special prayers and rituals across India.",
+     "importance": 8,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    },
+    {
+     "kind": "milestone",
+     "name": "Establishment of the Border Security Force (BSF)",
+     "role": "",
+     "description": "Marking the foundation of India's premier border guarding organization, established on December 1, 1965.",
+     "importance": 7,
+     "confident": true,
+     "source_url": "https://observervoice.com/1-december-in-indian-and-world-history-4633"
+    },
+    {
+     "kind": "festival",
+     "name": "Hornbill Festival",
+     "role": "",
+     "description": "Famous cultural festival celebrating the rich heritage and traditions of Nagaland, beginning on December 1.",
+     "importance": 7,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    },
+    {
+     "kind": "milestone",
+     "name": "First Color Photograph of Earth from Space",
+     "role": "",
+     "description": "Historic space technology milestone achieved on December 1, 1959, capturing our planet from outer space.",
+     "importance": 7,
+     "confident": true,
+     "source_url": "https://observervoice.com/1-december-in-indian-and-world-history-4633"
+    }
+   ],
+   "used": [
+    "World AIDS Day"
+   ]
+  },
+  "5": {
+   "candidates": [
+    {
+     "kind": "world_day",
+     "name": "World AIDS Day",
+     "role": "",
+     "description": "Global observance dedicated to raising awareness about the HIV/AIDS epidemic and supporting prevention efforts.",
+     "importance": 10,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    },
+    {
+     "kind": "festival",
+     "name": "Kalabhairav Jayanti",
+     "role": "",
+     "description": "Traditional Hindu festival dedicated to the worship of Lord Kalabhairav, observed with special prayers and rituals.",
+     "importance": 7,
+     "confident": true,
+     "source_url": "https://english.dainikjagranmpcg.com/religion/december-2026-religious-calendar-check-hindu-festivals-hanukkah-bodhi-day/article-45720"
+    }
+   ],
+   "used": [
+    "World AIDS Day"
+   ]
+  },
+  "6": {
+   "candidates": [
+    {
+     "kind": "world_day",
+     "name": "World AIDS Day",
+     "role": "",
+     "description": "Observing global solidarity, awareness, and support in the ongoing fight against HIV/AIDS.",
+     "importance": 9,
+     "confident": true,
+     "source_url": "https://www.herzindagi.com/society-culture/december-2026-calendar-full-list-of-holidays-festivals-and-important-dates-article-1073039"
+    },
+    {
+     "kind": "birthday",
+     "name": "Federico Faggin",
+     "role": "Italian physicist and engineer who designed the world's first commercial microprocessor.",
+     "description": "Celebrating the birth of a microelectronics pioneer whose innovation shaped modern computing and IT hardware.",
+     "importance": 8,
+     "confident": true,
+     "source_url": "https://www.computerhope.com/cgi-bin/history.pl?12-1="
+    },
+    {
+     "kind": "birthday",
+     "name": "Nicholas Negroponte",
+     "role": "American architect and pioneering founder of MIT's Media Lab.",
+     "description": "Honoring a visionary leader who advanced human-computer interaction and global digital literacy initiatives.",
+     "importance": 7,
+     "confident": true,
+     "source_url": "https://www.computerhope.com/cgi-bin/history.pl?12-1="
+    },
+    {
+     "kind": "festival",
+     "name": "Kalabhairav Jayanti",
+     "role": "",
+     "description": "A traditional Hindu festival dedicated to honoring Lord Kalabhairav with special prayers and rituals.",
+     "importance": 6,
+     "confident": true,
+     "source_url": "https://english.dainikjagranmpcg.com/religion/december-2026-religious-calendar-check-hindu-festivals-hanukkah-bodhi-day/article-45720"
+    }
+   ],
+   "used": []
+  }
+ }
+}
